@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion | B.M.J SERVICE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #0b1c2d;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #ffffff;
+            font-size: 22px;
+        }
+
+        header a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* CONTAINER */
+        .container {
+            max-width: 450px;
+            background-color: #ffffff;
+            margin: 70px auto;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #0b1c2d;
+        }
+
+        .container p {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        /* FORM */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        input {
+            padding: 12px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #0b1c2d;
+        }
+
+        button {
+            background-color: #ff9800;
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            color: #000;
+        }
+
+        button:hover {
+            background-color: #e68900;
+        }
+
+        .links {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .links a {
+            color: #0b1c2d;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #06101c;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>B.M.J SERVICE</h1>
+    <a href="index.html">Accueil</a>
+</header>
+
+<div class="container">
+    <h2>Connexion</h2>
+    <p>Connectez-vous pour accéder à votre espace de formation.</p>
+
+    <form action="dashboard.html" method="post">
+        <label for="email">Adresse email</label>
+        <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+
+        <label for="password">Mot de passe</label>
+        <input type="password" id="password" name="password" placeholder="Votre mot de passe" required>
+
+        <button type="submit">Se connecter</button>
+    </form>
+
+    <div class="links">
+        <p>
+            Vous n’avez pas de compte ?
+            <a href="inscription.html">Créer un compte</a>
+        </p>
+        <p style="margin-top:10px;">
+            <a href="index.html">Retour à l’accueil</a>
+        </p>
+    </div>
+</div>
+
+<footer>
+    © 2026 B.M.J SERVICE – Plateforme de formation professionnelle
+</footer>
+
+</body>
+</html>

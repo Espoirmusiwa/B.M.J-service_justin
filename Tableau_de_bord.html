@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord | B.M.J SERVICE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #0b1c2d;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+
+        header h1 {
+            color: #fff;
+            font-size: 22px;
+        }
+
+        .menu-icon {
+            font-size: 28px;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        /* MENU */
+        .menu {
+            position: absolute;
+            top: 65px;
+            right: 8%;
+            background-color: #fff;
+            width: 220px;
+            border-radius: 6px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            display: none;
+            flex-direction: column;
+            z-index: 1000;
+        }
+
+        .menu a {
+            padding: 15px;
+            text-decoration: none;
+            color: #0b1c2d;
+            font-weight: bold;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+        }
+
+        .menu a:hover {
+            background-color: #f4f6f8;
+        }
+
+        /* MAIN */
+        main {
+            padding: 40px 8%;
+        }
+
+        main h2 {
+            margin-bottom: 30px;
+            color: #0b1c2d;
+            text-align: center;
+        }
+
+        /* BOOK GRID */
+        .books {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .book {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .book img {
+            width: 70px;
+            margin-bottom: 15px;
+        }
+
+        .book h3 {
+            margin-bottom: 10px;
+            color: #0b1c2d;
+            font-size: 18px;
+        }
+
+        .book p {
+            font-size: 14px;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .book a {
+            background-color: #ff9800;
+            padding: 10px 20px;
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        footer {
+            background-color: #06101c;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>B.M.J SERVICE</h1>
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+    <div class="menu" id="menu">
+        <a href="profil.html">Mon profil</a>
+        <a href="livres.html">Livres</a>
+        <a href="formations.html">Formations</a>
+        <a href="paiement.html">Paiement VIP</a>
+        <a href="index.html">Déconnexion</a>
+    </div>
+</header>
+
+<main>
+    <h2>Bibliothèque de livres</h2>
+
+    <div class="books">
+        <div class="book">
+            <img src="https://cdn-icons-png.flaticon.com/512/29/29302.png" alt="Livre">
+            <h3>Investisseur intelligent</h3>
+            <p>Découvrez les stratégies essentielles pour devenir un investisseur avisé.</p>
+            <a href="lecture.html">Lire</a>
+        </div>
+
+        <div class="book">
+            <img src="https://cdn-icons-png.flaticon.com/512/2232/2232688.png" alt="Livre">
+            <h3>L'homme le plus riche de Babylone</h3>
+            <p>Apprenez les principes intemporels de la richesse et de la prospérité.</p>
+            <a href="lecture.html">Lire</a>
+        </div>
+
+        <div class="book">
+            <img src="https://cdn-icons-png.flaticon.com/512/3145/3145765.png" alt="Livre">
+            <h3>7 secrets de Warren Buffet</h3>
+            <p>Les clés du succès et des décisions financières du célèbre investisseur.</p>
+            <a href="lecture.html">Lire</a>
+        </div>
+
+        <div class="book">
+            <img src="https://cdn-icons-png.flaticon.com/512/2702/2702134.png" alt="Livre">
+            <h3>Agir pour réussir</h3>
+            <p>Des stratégies pratiques pour passer à l’action et atteindre vos objectifs.</p>
+            <a href="lecture.html">Lire</a>
+        </div>
+    </div>
+</main>
+
+<footer>
+    © 2026 B.M.J SERVICE – Tableau de bord utilisateur
+</footer>
+
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById("menu");
+        menu.style.display = (menu.style.display === "flex") ? "none" : "flex";
+    }
+</script>
+
+</body>
+</html>
